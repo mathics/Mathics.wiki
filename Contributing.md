@@ -16,6 +16,6 @@ There are various tools for working with git, e.g., [EGit](http://www.eclipse.or
 
 This was only a short outline of the usual git workflow. For a more complete reference, see the [Git Reference](http://gitref.org/) or others. One powerful feature of git is branching - you should check it out.
 
-Before and while working on something, write to [mathics-devel](https://groups.google.com/forum/?fromgroups#!forum/mathics-devel) to give other developers the chance to comment on your work and to help you.
+Before, while, and after working on something, write to [mathics-devel](https://groups.google.com/forum/?fromgroups#!forum/mathics-devel) to give other developers the chance to comment on your work and to help you.
 
 Thanks for your contributions, and happy coding!
