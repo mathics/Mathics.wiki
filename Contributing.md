@@ -6,7 +6,7 @@ Here is the basic workflow for contributions to the Mathics source code:
 
 1. Push your local changes to your upstream github repository. Do this regularly to have backups and to enable others to view what you're working on. Your changes will still not be in the main Mathics repository (except you are [poeschko](https://github.com/poeschko)).
 
-1. Test your code! Run `python test.py` to run the whole Mathics test suite. Use `python test.py -S SYMBOL` regularly to run all test cases for a specific `SYMBOL`. You might also want to [build the documentation PDF](http://www.mathics.net/doc/manual/implementation/documentation-and-tests/) to see how it is affected by your changes to documentation.
+1. Test your code! Run `python test.py` to run the whole Mathics test suite. Use `python test.py -s SYMBOL` regularly to run all test cases for a specific `SYMBOL`. You might also want to [build the documentation PDF](http://www.mathics.net/doc/manual/implementation/documentation-and-tests/) to see how it is affected by your changes to documentation.
 
 1. Make a github pull request to have your code integrated in the main repository (see the [help on pull requests](https://help.github.com/articles/using-pull-requests)). After your code has been successfully reviewed, it will officially be part of Mathics.
 
