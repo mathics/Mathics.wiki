@@ -1,12 +1,11 @@
-Pre-Release
-==========
-* update VERSION mathics/settings.py
-* update CHANGES.rst
+(draft)
 
 Release
 =======
-* Create a new branch for the release candidate
-* Tag the release on github
+On poeschko/Mathics master branch. For each release candidate:
+* update `VERSION` in `mathics/settings.py`
+* update version number in `CHANGES.rst`.
+* Tag the final release on Github.
 
 Post-Release
 ============
