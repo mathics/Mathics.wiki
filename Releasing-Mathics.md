@@ -7,6 +7,7 @@ Pre-Release
 Release
 =======
 * Build the docs `python mathics/test.py -t`
+* Build the windows binaries
 * Tag the release on github
 
 Post-Release
