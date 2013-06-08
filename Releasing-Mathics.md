@@ -1,6 +1,3 @@
-Work in Progress!
-----------------
-
 Pre-Release
 ==========
 * Merge 
