@@ -27,7 +27,7 @@ apt-get install python-dev libsqlite3-dev
 ```
 
 # Running Mathics
-In the directory conaining the mathics source code run
+In the directory containing the Mathics source code run
 
 ```bash
 cd Mathics
