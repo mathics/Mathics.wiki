@@ -21,7 +21,7 @@ in whatever directory you want to put it.
 # Required Libraries
 In addition to the Mathics source code you'll also require two other other libraries python-dev and libsqlite3-dev. 
 
-For ubuntu command to install them is
+For Ubuntu the command to install them is
 ```bash
 apt-get install python-dev libsqlite3-dev
 ```
