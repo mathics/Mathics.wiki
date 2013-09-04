@@ -1,0 +1,51 @@
+# Getting the Bleeding Edge
+
+## The easy way
+
+If you don't want to learn git or the command line, the easiest way is to use GitHub's git client for your operating system ([Mac](http://mac.github.com/); [Windows](http://windows.github.com/)), and just clone poeschko/Mathics (there is a button at the top of https://github.com/poeschko/Mathics that says "Clone in Mac" or "Clone in Windows" depending on your platform). You can then run or install Mathics from the directory it downloads.  
+
+On Linux, you will need to use the command line.
+
+## Using the command line
+
+This guide is specifically for Linux and Mac OS X.  On Windows, you can do the same thing using msysgit.
+
+Basically, if you have never used git before, you need to just install it either from your operating system's package manager (for Mac OS X, fink is recommended), or from http://git-scm.com/ and run
+
+```bash
+git clone git://github.com/poeschko/Mathics.git
+```
+
+in whatever directory you want to put it, and then
+
+```bash
+cd Mathics
+python mathics/main.py
+```
+
+or you can install it using
+
+```bash
+python ./setup.py install
+```
+
+Assuming everything worked Mathics should be installed for your system.
+
+# Launching 
+
+You can launch the command line program
+
+```bash
+mathics
+```
+
+or start the server with
+```bash
+mathicsserver
+```
+
+and navigate to [http://localhost:8000](http://localhost:8000) with your favourite web browser. If you're using the web frontend don't forget to initialize the database with
+
+```bash
+python ./setup.py initialize
+```
