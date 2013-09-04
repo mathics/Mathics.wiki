@@ -1,4 +1,4 @@
-# Getting the Bleeding Edge
+# Getting the bleeding Edge
 
 ## The easy way
 
@@ -16,7 +16,18 @@ Basically, if you have never used git before, you need to just install it either
 git clone git://github.com/poeschko/Mathics.git
 ```
 
-in whatever directory you want to put it, and then
+in whatever directory you want to put it.
+
+# Required Libraries
+In addition to the Mathics source code you'll also require two other other libraries python-dev and libsqlite3-dev. 
+
+For linux command to install them is
+```bash
+apt-get install python-dev libsqlite3-dev
+```
+
+# Running Mathics
+In the directory conaining the mathics source code run
 
 ```bash
 cd Mathics
@@ -29,11 +40,7 @@ or you can install it using
 python ./setup.py install
 ```
 
-Assuming everything worked Mathics should be installed for your system.
-
-# Launching 
-
-You can launch the command line program
+Assuming everything worked Mathics should be installed for your system. You can now launch the command line program
 
 ```bash
 mathics
