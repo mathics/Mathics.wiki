@@ -23,7 +23,7 @@ In addition to the Mathics source code you'll also require two other other libra
 
 For Ubuntu the command to install them is
 ```bash
-apt-get install python-dev libsqlite3-dev
+apt-get install python-dev libsqlite3-dev python-setuptools
 ```
 
 # Running Mathics
