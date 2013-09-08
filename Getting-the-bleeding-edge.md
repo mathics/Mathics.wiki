@@ -37,7 +37,7 @@ python mathics/main.py
 or you can install it using
 
 ```bash
-python ./setup.py install
+python setup.py install
 ```
 
 Assuming everything worked Mathics should be installed for your system. You can now launch the command line program
@@ -54,5 +54,5 @@ mathicsserver
 and navigate to [http://localhost:8000](http://localhost:8000) with your favourite web browser. If you're using the web frontend don't forget to initialize the database with
 
 ```bash
-python ./setup.py initialize
+python setup.py initialize
 ```
