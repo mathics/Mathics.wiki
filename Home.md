@@ -1,3 +1,24 @@
 Welcome to the Mathics wiki!
 
 There is a special page on [[Contributing]] to the Mathics source code.
+
+What is Mathics
+---------------
+Mathics is a general-purpose computer algebra system (CAS). It is meant to be a free, light-weight alternative to Mathematica.
+
+Documentation
+-------------
+The main web documentation is maintained at
+http://www.mathics.net/doc/. You can also download a pdf from http://mathics.org/doc/mathics.pdf.
+
+To access the documentation for the development branch of Mathics you'll have to download Mathics.
+Once you install mathics locally, you can access the documentation through the web frontend by clicking on the 'Documentaion' tab at the top right.
+
+You can also build the pdf yourself. See [[Building-the-documentation]] for details.
+
+Development
+-----------
+* [[Contributing]]
+* [[Getting-the-bleeding-edge]]
+* [[Building-the-documentation]]
+* [[Releasing]] (draft)
