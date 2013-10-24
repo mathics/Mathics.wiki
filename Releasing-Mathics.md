@@ -9,7 +9,7 @@ On poeschko/Mathics master branch. For each release candidate:
 
 Post-Release
 ============
-* Build the docs `python mathics/test.py -t` and upload to mathics.org
+* Build the docs and upload to mathics.org
 * Build the windows binaries and upload them to mathics.org
 * Upload to PyPI
 * Update mathics.org front page
