@@ -2,6 +2,8 @@ Welcome to the Mathics wiki!
 
 There is a special page on [[Contributing]] to the Mathics source code.
 
+If you're looking for instructions on how to install the latest version of Mathics, take a look at the [[Installing]] page.
+
 What is Mathics
 ---------------
 Mathics is a general-purpose computer algebra system (CAS). It is meant to be a free, light-weight alternative to Mathematica.
