@@ -3,8 +3,8 @@ Draft
 Release
 =======
 On poeschko/Mathics master branch. For each release candidate:
-* update `VERSION` in `mathics/settings.py`
-* update version number in `CHANGES.rst`.
+* update `__version__` in `mathics/version.py`
+* update in `CHANGES.rst`.
 * Tag the final release on Github.
 
 Post-Release
