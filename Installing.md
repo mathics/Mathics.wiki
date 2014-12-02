@@ -10,12 +10,7 @@ Unpack it, change to the corresponding directory, and then (as root):
 
     python setup.py install
 
-To initialize your local Mathics server, run
-
-    python setup.py initialize
-
-as the user who you want to execute Mathics with (usually not as root).
-Finally, you can run your local Mathics server with
+Now, you can run your local Mathics server with
 
     mathicsserver
 
