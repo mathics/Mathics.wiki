@@ -35,6 +35,6 @@ make latex
 Known Issues
 -----------
 There is a bug [1] in asymptote 2.24, which may cause the creation of the 3D graphics to fail.
-The current workaround is to downgrade to 2.23.
+The current workaround is either to downgrade to 2.23 or pass the `-render=0` command line option to `asy`
 
 [1] http://sourceforge.net/p/asymptote/bugs/162/
