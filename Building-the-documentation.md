@@ -34,9 +34,7 @@ make latex
 
 Known Issues
 -----------
-- There is a bug [1] in asymptote 2.24, which may cause the creation of the 3D graphics to fail.
+- There is a bug ([report](http://sourceforge.net/p/asymptote/bugs/162/)) in asymptote 2.24, which may cause the creation of the 3D graphics to fail.
 The current workaround is either to downgrade to 2.23 or pass the `-render=0` command line option to `asy`.
-
-[1] http://sourceforge.net/p/asymptote/bugs/162/
 
 - If you see the bug `plain Label.asy: 670.23: reading array of length 2 with out-of-bounds index 2` or similar I don't know how to fix it. It's an asymptote bug with labels in 3D graphics. The current workaround is to comment out all the labels in `mathics/doc/tex/documentation.tex` for 3D images.
