@@ -4,7 +4,7 @@ Get [Python](http://www.python.org/) if you don't have it already (you probably 
 
 or something equivalent.
 
-[Dowload Mathics](http://mathics.org/release/mathics-0.6.0rc1.zip)
+[Dowload Mathics](https://github.com/mathics/Mathics/releases/latest)
 
 Unpack it, change to the corresponding directory, and then (as root):
 
