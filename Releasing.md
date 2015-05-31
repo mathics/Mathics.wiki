@@ -1,5 +1,3 @@
-Draft
-
 Release
 =======
 On mathics/Mathics master branch. For each release candidate:
