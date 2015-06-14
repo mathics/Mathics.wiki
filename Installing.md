@@ -1,3 +1,5 @@
+Note: setuptools will install the dependcies for you automatically. If you would prefer to do this manually, using a package manager for example, the dependencies are listed in `setup.py`.
+
 Get [Python](http://www.python.org/) if you don't have it already (you probably have it if you're on Linux or a Mac). In addition, you need some libraries. Get them using
 
     apt-get install python-dev libsqlite3-dev python-setuptools
