@@ -2,7 +2,9 @@ Mathics Best practises
 ======================
 
 - Install PyPy
-```sudo apt-get install pypy```
+```
+sudo apt-get install pypy
+```
 
 - Install Setuptools
 ```
