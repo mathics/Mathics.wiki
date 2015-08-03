@@ -1,0 +1,23 @@
+- Install PyPy
+`
+apt-get install pypy
+`
+
+- Install Setuptools
+`curl -O http://peak.telecommunity.com/dist/ez_setup.py`
+`pypy ez_setup.py`
+
+- Download and Install Mathics
+```
+curl -L  -O https://github.com/mathics/Mathics/releases/download/v0.8/mathics-0.8.tar.gz`
+tar xzf mathics-0.8.tar.gz
+cd mathics-0.8/
+sudo pypy setup.py install
+```
+
+You can now run the web server with `mathicsserver -e` but you probably want to make some changes first.
+- disable the files module by setting `ENABLE_FILES_MODULE = False` in `mathics/settings.py` (otherwise remote users will be able to read and write local files).
+- set an execution timeout in `mathics/setttings.py`, e.g. `TIMEOUT = 10` for a 10s limit. 
+- Various other changes in the `settings.py` file like email addresses.
+
+You probably also want to run the server as a restricted user with a jail shell
