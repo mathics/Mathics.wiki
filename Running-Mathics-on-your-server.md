@@ -1,11 +1,14 @@
+Mathics Best practises
+======================
+
 - Install PyPy
-`
-apt-get install pypy
-`
+```sudo apt-get install pypy```
 
 - Install Setuptools
-`curl -O http://peak.telecommunity.com/dist/ez_setup.py`
-`pypy ez_setup.py`
+```
+curl -O http://peak.telecommunity.com/dist/ez_setup.py
+pypy ez_setup.py
+```
 
 - Download and Install Mathics
 ```
