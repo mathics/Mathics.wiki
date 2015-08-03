@@ -25,4 +25,4 @@ You can now run the web server with `mathicsserver -e` but you probably want to 
 - set an execution timeout in `mathics/setttings.py`, e.g. `TIMEOUT = 10` for a 10s limit. 
 - Various other changes in the `settings.py` file like email addresses.
 
-You probably also want to run the server as a restricted user with a jail shell
+You probably also want to run the server as a restricted user within a jail shell
