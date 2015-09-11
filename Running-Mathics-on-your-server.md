@@ -1,5 +1,7 @@
-Mathics Best practises
-======================
+This guide descrbes how to setup Mathics on a local network. There are additional (security) considerations for running Mathics on a publically facing webserver.
+
+Best practises for a local network
+===================================
 
 - Install PyPy
 ```
