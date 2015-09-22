@@ -22,3 +22,16 @@ Now, you can run your local Mathics server with
 or the console version with
 
     mathics
+
+Installing Mathics (Windows)
+-----------------------------
+
+install [python2.7](https://www.python.org/downloads/) and [pip](https://pypi.python.org/pypi/setuptools#windows-simplified) then run
+
+    "C:\Python27\Scripts\pip.exe" install python-dateutil argparse mpmath ply django==1.6 sympy==0.7.6
+
+Download [mathics](https://github.com/mathics/Mathics/releases/latest) extract and run
+
+    C:\Python27\python.exe setup.py install
+
+Run `"C:\Python27\Scripts\mathicsserver" -p 314` or `C:\Python27\Scripts\mathics`
