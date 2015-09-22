@@ -26,7 +26,7 @@ or the console version with
 Installing Mathics (Windows)
 -----------------------------
 
-install [python2.7](https://www.python.org/downloads/) and [pip](https://pypi.python.org/pypi/setuptools#windows-simplified) then run
+install [python2.7](https://www.python.org/downloads/), [setuptools](https://pypi.python.org/pypi/setuptools#windows-simplified) and [pip](https://pip.pypa.io/en/latest/installing/) then run
 
     "C:\Python27\Scripts\pip.exe" install python-dateutil argparse mpmath ply django==1.6 sympy==0.7.6
 
