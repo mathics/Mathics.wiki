@@ -1,4 +1,4 @@
-**Note:** setuptools will install the dependcies for you automatically. If you would prefer to do this manually, using a package manager for example, the dependencies are listed in `setup.py`.
+**Note:** setuptools will install the dependencies for you automatically. If you would prefer to do this manually, using a package manager for example, the dependencies are listed in `setup.py`.
 
 Installing Mathics (on Ubuntu)
 ------------------------------
