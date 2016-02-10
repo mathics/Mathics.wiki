@@ -3,7 +3,11 @@
 Installing Mathics (on Ubuntu)
 ------------------------------
 
-Get [Python](http://www.python.org/) if you don't have it already (you probably have it if you're on Linux or a Mac). In addition, you need some libraries. Get them using
+Get [Python](http://www.python.org/) if you don't have it already
+
+    apt-get install python
+
+In addition, you need some libraries. Get them using
 
     apt-get install python-dev libsqlite3-dev python-setuptools
 
