@@ -23,4 +23,4 @@ Development
 * [[Contributing]]
 * [[Getting-the-bleeding-edge]]
 * [[Building-the-documentation]]
-* [[Releasing]] (draft)
+* [[Releasing]]
