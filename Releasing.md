@@ -16,9 +16,11 @@ Post-Release
 
 Upload the release to PyPI
 --------------------------
-```
+Make a source distribution:
+```bash
 python setup.py sdist
 ```
-```
-> twine upload dist/Mathics-VERSION.tar.gz
+Upload it to PyPI with twine
+```bash
+twine upload dist/Mathics-VERSION.tar.gz
 ```
