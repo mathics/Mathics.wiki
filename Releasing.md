@@ -13,4 +13,4 @@ Post-Release
 * Roll the new version to the live mathics servers, e.g. mathics.net
 * Announce release on Google-Groups pages (mathics-devel and mathics-users)
 * Upload the release to PyPI
-* Update `__version__` to NEXT_VERSION.dev0
+* Update `__version__` to `NEXT_VERSION.dev0`
