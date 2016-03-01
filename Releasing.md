@@ -8,9 +8,17 @@ On mathics/Mathics master branch. For each release candidate:
 * Tag the final release on Github and upload the tar.gz and zip archives
 
 Post-Release
-============
+------------
 * Upload the docs
 * Roll the new version to the live mathics servers, e.g. mathics.net
 * Announce release on Google-Groups pages (mathics-devel and mathics-users)
-* Upload the release to PyPI
 * Update `__version__` to `NEXT_VERSION.dev0`
+
+Upload the release to PyPI
+--------------------------
+```
+python setup.py sdist
+```
+```
+> twine upload dist/Mathics-VERSION.tar.gz
+```
