@@ -10,7 +10,7 @@ Here is the basic workflow for contributions to the Mathics source code:
 
 1. Make a github pull request to have your code integrated in the main repository (see the [help on pull requests](https://help.github.com/articles/using-pull-requests)). After your code has been successfully reviewed, it will officially be part of Mathics. Once you open a pull request some automated tests will run on Travis CI. If one of these tests fail click on the details link and try to figure out why.
 
-1. Every now and then, a version of Mathics is released, i.e., packaged and uploaded on [mathics.org](http://mathics.org). This is usually the time when the code running on [mathics.net](http://mathics.net) is updated as well.
+1. Every now and then, a version of Mathics is released, i.e., packaged and uploaded. This is usually the time when the code running on the Mathics mirrors is updated as well.
 
 There are various tools for working with git, e.g., [EGit](http://www.eclipse.org/egit/) for [Eclipse](http://www.eclipse.org/). However, using git on the console is also convenient (and sometimes a lot faster).
 
