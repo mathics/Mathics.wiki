@@ -32,6 +32,6 @@ Download [mathics](https://github.com/mathics/Mathics/releases/latest) extract a
 
     C:\Python27\python.exe setup.py install
 
-Run `"C:\Python27\Scripts\mathicsserver" -p 314` or `C:\Python27\Scripts\mathics`
+Run `"C:\Python27\Scripts\mathicsserver" -p 314` or `C:\Python27\Scripts\mathics --colors nocolor`
 
 Note: The commands are for Python 2.7 but Mathics also runs under Python 3.
