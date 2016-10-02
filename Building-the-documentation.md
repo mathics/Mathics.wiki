@@ -1,5 +1,7 @@
 To build the documentation you'll first have to download the development branch. See [[Getting-the-bleeding-edge]] for details on how to do this.
 
+Note that all optional modules are required to build the docs, see [#609](../issues/609). In practice this means that the docs can only be built with Python2
+
 Before you start you'll have to install a few extra packages. You will need imagemagick, asymptote and a few latex related packages. This can be performed with
 
 ```bash
@@ -42,3 +44,17 @@ The current workaround is either to downgrade to 2.23 or pass the `-render=0` co
 sed -i 's_^label_// label_g' documentation.tex
 sed -i 's_^// label("$_label("$_g' documentation.tex
 ```
+
+-  Trying to build the docs with a missing dependency will fail when building the pdf, see [#609](../issues/609):
+```
+./documentation.tex:7880: LaTeX Error: Something's wrong--perhaps a missing \it
+em.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.7880 \end{tests}
+                  
+? 
+``` 
