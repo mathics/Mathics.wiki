@@ -3,7 +3,7 @@ To build the documentation you'll first have to download the development branch.
 Before you start you'll have to install a few extra packages. You will need imagemagick, asymptote and a few latex related packages. This can be performed with
 
 ```bash
-apt-get install asymptote imagemagick texlive-latex-extra texlive-latex3 texlive-fonts-recommended latexmk
+apt-get install inkscape asymptote imagemagick texlive-latex-extra texlive-latex3 texlive-fonts-recommended latexmk
 ```
 
 In the Mathics source code directory run:
