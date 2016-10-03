@@ -51,8 +51,4 @@ or start the server with
 mathicsserver
 ```
 
-and navigate to [http://localhost:8000](http://localhost:8000) with your favourite web browser. If you're using the web frontend don't forget to initialize the database with
-
-```bash
-python setup.py initialize
-```
+and navigate to [http://localhost:8000](http://localhost:8000) with your favourite web browser.
