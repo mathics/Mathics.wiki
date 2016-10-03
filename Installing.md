@@ -1,6 +1,6 @@
 Requirements
 ------------
-Mathics runs on Python 2.7 along with Python 3.3 and later. We also support PyPy. The requirements will be installed automatically if you use pip. They are listed in [setup.py](https://github.com/mathics/Mathics/blob/master/setup.py).
+Mathics runs on Python 2.7 along with Python 3.3 and later. We also support PyPy. The requirements will be installed automatically if you use pip. They are also listed in [setup.py](https://github.com/mathics/Mathics/blob/master/setup.py).
 
 Installing with pip
 -------------------
