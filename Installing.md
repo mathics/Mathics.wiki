@@ -1,17 +1,7 @@
-**Note:** setuptools will install the dependencies for you automatically. If you would prefer to do this manually, using a package manager for example, the dependencies are listed in `setup.py`.
+Installing
+----------
 
-Installing Mathics (on Ubuntu)
-------------------------------
-
-Get `setuptools` if you don't have it already (as root):
-
-    apt-get install python-setuptools
-
-[Download Mathics](https://github.com/mathics/Mathics/releases/latest)
-
-Unpack it, change to the corresponding directory, and then (as root):
-
-    python setup.py install
+    pip install mathics
 
 Now, you can run your local Mathics server with
 
