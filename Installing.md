@@ -1,7 +1,12 @@
-Installing
-----------
+Installing with pip
+-------------------
+
+The easiest way to install Mathics is with pip:
 
     pip install mathics
+
+Running Mathics
+---------------
 
 Now, you can run your local Mathics server with
 
