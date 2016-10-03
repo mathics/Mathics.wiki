@@ -25,11 +25,7 @@ Installing Mathics (Windows)
 
 install [python](https://www.python.org/downloads/), [setuptools](https://pypi.python.org/pypi/setuptools#windows-simplified) and [pip](https://pip.pypa.io/en/latest/installing/) then run
 
-    "C:\Python27\Scripts\pip.exe" install python-dateutil argparse mpmath ply django==1.8 sympy==0.7.6
-
-Download [mathics](https://github.com/mathics/Mathics/releases/latest) extract and run
-
-    C:\Python27\python.exe setup.py install
+    "C:\Python27\Scripts\pip.exe" install mathics
 
 Run `"C:\Python27\Scripts\mathicsserver" -p 314` or `C:\Python27\Scripts\mathics --colors nocolor`
 
