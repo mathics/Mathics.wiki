@@ -1,13 +1,23 @@
 Requirements
 ------------
-Mathics runs on Python 2.7 along with Python 3.3 and later. We also support PyPy. The requirements will be installed automatically if you use pip. They are also listed in [setup.py](https://github.com/mathics/Mathics/blob/master/setup.py).
+Mathics runs on Python 3.6 or later. We also support PyPy 3.6 or later. The requirements will be installed automatically if you use pip. They are also listed in [setup.py](https://github.com/mathics/Mathics/blob/master/setup.py).
 
-Installing with pip
--------------------
+Installing
+----------
 
-The easiest way to install Mathics is with pip:
+There may be additional dependencies, especially if you want to build the documentation, or do full testing, or get the best performance using Cython.
 
-    pip install mathics
+Until we have a 1.1 release, you have to install from git
+
+```
+   $ git clone https://github.com/mathics/Mathics.git
+   $ cd Mathics
+   $ make install
+```
+
+Alternatively use `make develop or `pip install -e` to run the code installed form where the source-code is checked out. In doing this, code changes in the source tree are reflected immediately when you rerun.
+
+Of course, you may not want this, but instead want to run from a copy of the last stable code, so that's what `make install` does.
 
 Running Mathics
 ---------------
@@ -20,13 +30,3 @@ or the console version with
 
     mathics
 
-Installing Mathics (Windows)
------------------------------
-
-install [python](https://www.python.org/downloads/), [setuptools](https://pypi.python.org/pypi/setuptools#windows-simplified) and [pip](https://pip.pypa.io/en/latest/installing/) then run
-
-    "C:\Python27\Scripts\pip.exe" install mathics
-
-Run `"C:\Python27\Scripts\mathicsserver" -p 314` or `C:\Python27\Scripts\mathics --colors nocolor`
-
-Note: The commands are for Python 2.7 but Mathics also runs under Python 3.
