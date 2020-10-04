@@ -12,7 +12,7 @@ for information on this program.
 
 The file `mathics/doc/tex/data` is created from running `test.py` and is used both in the Django interface as well for creating the PDF that appears in https://mathics.org/mathics-1.1dev.pdf. 
 
-# Writing tests
+# Writing doctests tests.
 
 The docstrings for various built-ins have docstrings that are marked up and used to create documents. The module `mathics/doc.py` reads the docstrings.
 
