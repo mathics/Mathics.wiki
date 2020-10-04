@@ -1,17 +1,17 @@
 To build the documentation you'll first have to download the development branch. See [[Getting-the-bleeding-edge]] for details on how to do this.
 
-Note that all optional modules are required to build the docs, see [#609](../issues/609). In practice this means that the docs can only be built with Python2
+Note that all optional modules are required to build the docs, see [#609](../issues/609). 
 
-Before you start you'll have to install a few extra packages. You will need imagemagick, asymptote and a few latex related packages. This can be performed with
+Before you start you'll have to install a few extra packages. You will need imagemagick, asymptote and a few latex, xetex related packages. This can be performed with
 
 ```bash
-apt-get install inkscape asymptote imagemagick texlive-latex-extra texlive-latex3 texlive-fonts-recommended latexmk
+apt-get install texlive-font-utils latexmk texlive-xetex lmodern inkscape texlive-latex-extra texlive-latex texlive-fonts-recommended asymptote
 ```
 
 In the Mathics source code directory run:
 
 ```bash
-python mathics/test.py -o
+make doctest
 ```
 This will run all the tests and save the relevant output data. Then run:
 
@@ -19,7 +19,7 @@ This will run all the tests and save the relevant output data. Then run:
 python mathics/test.py -t
 ```
 
-which builds the needed tex files. We are now almost ready to build the pdf. Execute:
+which builds the needed TeX files. We are now almost ready to build the pdf. Execute:
 
 ```bash
 cd mathics/doc/
