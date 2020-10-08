@@ -7,12 +7,12 @@ Mathics runs on Python 3.6 or later. We also support PyPy 3.6 or later. Undernea
 
 Several additional dependecies over what is described above if you want to:
 
-* build the documentation
-* do full testing
+* build the documentation (which needs `xetex`, etc.) 
+* do full testing (which needs pytest, etc.)
 * run the command-line interface
-* run the Django-based webserver
+* run the Django 3.1 webserver (which needs SQLite, etc.)
 
-Until we have a 1.1 release, you have to either install from `git` or run from a docker container.
+Until we have a 1.1 release on PyPI, you have to either install from `git` or run from a docker container.
 
 ### Install from git
 
