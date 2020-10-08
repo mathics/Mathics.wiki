@@ -50,7 +50,7 @@ $ brew install sqlite3
 As an alternative to building from source or installing a Python package, you can run pre-built code via [docker](https://www.docker.com). To download a copy of the docker image run: 
 
 ```
-docker pull mathicsorg/mathics
+$ docker pull mathicsorg/mathics
 ```
 
 However you this step is also done implicitly if you just issue the command to run the code. That invocation is given in the next section. 
