@@ -11,6 +11,7 @@ Several additional dependecies over what is described above if you want to:
 * do full testing (which needs pytest, etc.)
 * run the command-line interface
 * run the Django 3.1 webserver (which needs SQLite, etc.)
+`
 
 Until we have a 1.1 release on PyPI, you have to either install from `git` or run from a docker container.
 
@@ -25,6 +26,24 @@ Until we have a 1.1 release on PyPI, you have to either install from `git` or ru
 Alternatively use `make develop` or `pip install -e` to run the code installed form where the source-code is checked out. In doing this, code changes in the source tree are reflected immediately when you rerun.
 
 Of course, you may not want this, but instead want to run from a copy of the last stable code, so that's what `make install` does.
+
+### OS-dependent packages
+
+For the installation above you may need OS-specific packages.
+
+For Debian/Ubuntu based systems: 
+
+```
+$ apt-get install python-dev libsqlite3-devp python-setuptools
+```
+
+as super-user, i.e. either after having issued `su` or by preceding the command with `sudo`).
+
+On Mac OS X
+
+```
+$ brew install sqlite3
+```
 
 ### From docker
 
