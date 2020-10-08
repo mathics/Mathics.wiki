@@ -58,14 +58,50 @@ However you this step is also done implicitly if you just issue the command to r
 
 ## Running Mathics
 
+### Running natively
 
-Now, you can run your local Mathics server with
+After installing, you cn run your a local Mathics command-line interface with:
+
+    $ mathics
+
+Issue
+
+```
+    # mathics --help
+```    
+
+to see a list of options.
+
+Also, see [mathicsscript](https://github.com/Mathics3/mathicsscript) for a more advanced command-line interface.
+
+The current command-line interface is minimal and is planned to stay that way.
+In particualr, it doesn't support graphics output. In the future though we hope to add this to `mathicsscript`.
+
+So chances are you will want to run the fancier Django-based web server. Do this with:
 
     $ mathicsserver
 
-or the console version with
+The first time this command is run it will create the database file for saving your sessions. Issue
 
-    $ mathics
+```
+  $ mathicsserver --help
+```  
+to see a list of options.
+
+You can set the used port by using the option `-p`, as in:
+
+```
+$ mathicsserver -p 8010
+```
+
+The default port for Mathics is 8000. Make sure you have the necessary privileges to start an application that listens to this port. Otherwise, you will have to run Mathics as super-user.
+
+By default, the Web server is only reachable from your local machine. To be able to access it from another computer, use the option `-e`.
+
+However, the server is only intended for local use, as it is a security risk to run it openly on a public Web server! 
+
+### Running via docker
+
 
 Another way to run `mathics` is via [docker](https://www.docker.com) using the `Mathics docker image https://hub.docker.com/repository/docker/mathicsorg/mathics on dockerhub.
 
@@ -81,12 +117,17 @@ If you want to add options add them at then end preceded with `--`: for example:
    $ docker run --rm -it --name mathics-cli -v /tmp:/usr/src/app/data mathicsorg/mathics --mode cli -- --help
 ```
 
-To run the Django web interface using docker image:
+In the above you are running `mathicsscript` (the enhanced CLI), not `mathics`.
+
+To run the Django 3.1-web interface using docker image run:
 
 ```
    $ docker run --rm -it --name mathics-web -p 8000:8000 -v /tmp:/usr/src/app/data mathicsorg/mathics --mode ui
 ```
 
+Consult the [docker-run command](https://docs.docker.com/engine/reference/run/) for information about changing external port number and other for other `docker run` options.
+
+Also see the previous section on security limitations.
 
 This dockerization was modified from [`sealemar/mathics-dockerized`](https://github.com/sealemar/mathics-dockerized). See that for more details on how this works.
 
