@@ -26,7 +26,7 @@ Alternatively use `make develop` or `pip install -e` to run the code installed f
 
 Of course, you may not want this, but instead want to run from a copy of the last stable code, so that's what `make install` does.
 
-## From docker
+### From docker
 
 As an alternative to building from source or installing a Python package, you can run pre-built code via [docker](https://www.docker.com). To download a copy of the docker image run: 
 
