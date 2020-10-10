@@ -18,12 +18,13 @@ The docstrings for various built-ins have docstrings that are marked up and used
 
 The `DocTest` class handles testing. Here are its formatting rules:
 
-* `#>` marks test private or one that does not appear as part of the documentation
-* `X>` shows the example in the docs, but disables testing the example 
-* `S>` shows the example in the docs, but disables testing if environment variable `SANDBOX` is set
-* `=`  compares the result text
-* `:` compares an (error) message
-* `|` Prints output
+* `>>` Marks test case; it will also appear as part of the documentation.
+* `#>` Marks test private or one that does not appear as part of the documentation.
+* `X>` Shows the example in the docs, but disables testing the example. 
+* `S>` Shows the example in the docs, but disables testing if environment variable `SANDBOX` is set.
+* `=` Compares the result text.
+* `:` Compares an (error) message.
+* `|` Prints output.
 
 
 
