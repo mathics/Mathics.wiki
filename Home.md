@@ -1,23 +1,13 @@
 Welcome to the Mathics wiki!
 
-There is a special page on [[Contributing]] to the Mathics source code.
-
-If you're looking for instructions on how to install the latest version of Mathics, take a look at the [[Installing-and-Running]] page.
-
 What is Mathics
 ---------------
 Mathics is a general-purpose computer algebra system (CAS). It is meant to be a free, open-source alternative to Mathematica.
 
-Documentation
--------------
+Here is are the main (mostly) wiki pages you might want to look at first:
 
-Web-based documention is available on-line from the Django-based Webserver. For PDF documentation on Mathics and what it contains the [Mathics.org site](http://mathics.org/mathics-latest.pdf).
-
-You can also build the pdf yourself. See [[Building-the-documentation]] for details.
-
-Development
------------
-* [[Contributing]]
-* [[Installing-and-Running]]
-* [[Building-the-documentation]]
-* [[Releasing]]
+* [[Installing-and-Running]]: How to install and run Mathics
+* [latest PDF doc](http://mathics.org/mathics-latest.pdf). This comeds form the [Mathics.org](https://mathics.org) site.
+* [[Building-the-documentation]]: Make your own PDF from sources
+* [[Contributing]]: How you can help improve this package
+* [[Releasing]]: The dance we go through to get this to you.
