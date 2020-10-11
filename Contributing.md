@@ -1,6 +1,6 @@
 Here is the basic workflow for contributions to the Mathics source code:
 
-1. Create your own github account and fork the [Mathics github repository](https://github.com/poeschko/Mathics) (see [github help on forking](https://help.github.com/articles/fork-a-repo) which also includes explanations of further steps).
+1. Create your own github account and fork the [Mathics github repository](https://github.com/mathics/Mathics) (see [github help on forking](https://help.github.com/articles/fork-a-repo) which also includes explanations of further steps).
 
 1. Clone your github repository to your local machine, edit the code, make commits. git is different to other version control systems such as SVN in the way that the whole repository (with its whole history) is also stored on your local machine. Therefore, commits are not the final steps to publish something, but rather atomic steps during development.
 
