@@ -9,25 +9,6 @@ apt-get install texlive-font-utils latexmk texlive-xetex lmodern inkscape texliv
 In the Mathics source code directory run:
 
 ```bash
-make doctest
+make doc
 ```
 This will run all the tests and save the relevant output data. Then run:
-
-```bash
-python mathics/test.py -t
-```
-
-which builds the needed TeX files. We are now almost ready to build the pdf. Execute:
-
-```bash
-cd mathics/doc/
-./images.sh
-```
-
-to construct the Mathics logo.
-Assuming everything worked, the documentation can now be built
-
-```bash
-cd tex/
-make latex
-```
