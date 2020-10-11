@@ -2,7 +2,7 @@
 
 ## The easy way
 
-If you don't want to learn git or the command line, the easiest way is to use GitHub's git client for your operating system ([Mac](http://mac.github.com/); [Windows](http://windows.github.com/)), and just clone mathics/Mathics (there is a button at the top of https://github.com/mathics/Mathics that says "Clone in Mac" or "Clone in Windows" depending on your platform). You can then run or install Mathics from the directory it downloads.  
+If you don't want to learn git or the command line, the easiest way is to use GitHub's git client for your operating system ([Mac](http://mac.github.com/); [Windows](http://windows.github.com/)), and just clone mathics/Mathics (there is a button at the top of https://github.com/mathics/Mathics that says "Clone in Mac" or "Clone in Windows" depending on your platform). You can then run or install Mathics from the directory it downloads.
 
 On Linux, you will need to use the command line.
 
@@ -19,7 +19,7 @@ git clone git://github.com/mathics/Mathics.git
 in whatever directory you want to put it.
 
 # Required Libraries
-In addition to the Mathics source code you'll also require two other other libraries python-dev and libsqlite3-dev. 
+In addition to the Mathics source code you'll also require two other other libraries python-dev and libsqlite3-dev.
 
 For Ubuntu the command to install them is
 ```bash
@@ -37,7 +37,7 @@ python mathics/main.py
 or you can install it using
 
 ```bash
-python setup.py install
+make install
 ```
 
 Assuming everything worked Mathics should be installed for your system. You can now launch the command line program

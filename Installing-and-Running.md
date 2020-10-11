@@ -5,25 +5,27 @@ Mathics runs on Python 3.6 or later. We also support PyPy 3.6 or later. Undernea
 
 ## Installing
 
-Several additional dependecies over what is described above if you want to:
+Several additional dependencies over what is described above if you want to:
 
-* build the documentation (which needs `xetex`, etc.) 
+* build the documentation (which needs `xetex`, etc.)
 * do full testing (which needs pytest, etc.)
 * run the command-line interface
 * run the Django 3.1 webserver (which needs SQLite, etc.)
 `
 
-Until we have a 1.1 release on PyPI, you have to either install from `git` or run from a docker container.
+Until we have a 1.1.x release on PyPI, you have to either install from `git` or run from a docker container.
 
 ### Install from git
 
-```
+Below we give command-line instructions. There is also GitHub's git client for your operating system ([Mac](http://mac.github.com/); [Windows](http://windows.github.com/)). For that, clone mathics/Mathics (there is a button at the top of https://github.com/mathics/Mathics that says "Clone in Mac" or "Clone in Windows" depending on your platform).
+
+```bash
 $ git clone https://github.com/mathics/Mathics.git
 $ cd Mathics
 $ make install
 ```
 
-Alternatively use `make develop` or `pip install -e` to run the code installed form where the source-code is checked out. In doing this, code changes in the source tree are reflected immediately when you rerun.
+Alternatively use `make develop` or `pip install -e` to run the code installed from where the source-code is checked out. In doing this, code changes in the source tree are reflected immediately when you rerun.
 
 Of course, you may not want this, but instead want to run from a copy of the last stable code, so that's what `make install` does.
 
@@ -31,7 +33,7 @@ Of course, you may not want this, but instead want to run from a copy of the las
 
 For the installation above you may need OS-specific packages.
 
-For Debian/Ubuntu based systems: 
+For Debian/Ubuntu based systems:
 
 ```
 $ apt-get install python-dev libsqlite3-devp python-setuptools
@@ -47,41 +49,52 @@ $ brew install sqlite3
 
 ### From docker
 
-As an alternative to building from source or installing a Python package, you can run pre-built code via [docker](https://www.docker.com). To download a copy of the docker image run: 
+As an alternative to building from source or installing a Python package, you can run pre-built code via [docker](https://www.docker.com). To download a copy of the docker image run:
 
 ```
 $ docker pull mathicsorg/mathics
 ```
 
-However you this step is also done implicitly if you just issue the command to run the code. That invocation is given in the next section. 
+However you this step is also done implicitly if you just issue the command to run the code. That invocation is given in the next section.
 
 
 ## Running Mathics
 
 ### Running natively
 
-After installing, you cn run your a local Mathics command-line interface with:
+#### Command-line interface
 
-```
+After installing, you can run your a local Mathics command-line interface with:
+
+```bash
 $ mathics
 ```
 
-Issue
+If you are running code from the source tree, i.e. "develop" mode, the the above is the same thing as running:
+
+```bash
+$ python mathic/main.py
+```
+
+To get a list of options run:
 
 ```
 $ mathics --help
-```    
-
-to see a list of options.
-
-Also, see [mathicsscript](https://github.com/Mathics3/mathicsscript) for a more advanced command-line interface.
-
-The current command-line interface is minimal and is planned to stay that way.
-In particualr, it doesn't support graphics output. In the future though we hope to add this to `mathicsscript`.
-
-So chances are you will want to run the fancier Django-based web server. Do this with:
-
 ```
+
+However note that the above CLI is pretty minimal and is likley to stay that way.
+
+For a more full-featured CLI see [mathicsscript](https://github.com/Mathics3/mathicsscript).
+
+In the future, `mathicsscript` this may support graphics output.
+
+#### Django-based-line interface
+
+Chances are you that instead of running a command-line interface you will want to run the fancier Django-based web server. This does support graphics output currently (although in the future we plan to improve that).
+
+To start the server after Mathics has been installed, run:
+
+```bash
 $ mathicsserver
 ```
 
@@ -89,7 +102,7 @@ The first time this command is run it will create the database file for saving y
 
 ```
 $ mathicsserver --help
-```  
+```
 to see a list of options.
 
 You can set the used port by using the option `-p`, as in:
@@ -102,7 +115,23 @@ The default port for Mathics is 8000. Make sure you have the necessary privilege
 
 By default, the Web server is only reachable from your local machine. To be able to access it from another computer, use the option `-e`.
 
-However, the server is only intended for local use, as it is a security risk to run it openly on a public Web server! 
+However, the server is only intended for local use, as it is a security risk to run it openly on a public Web server!
+
+If you are running from the source tree and instead want run the webserver in a mode where if you make changes to the code, the webserver will get restarted, we have a GNU Makefile target for doing that.
+
+Here, run:
+
+```bash
+$ make runserver
+```
+
+This is the same things as running `python mathics/manage.py runserver`.
+
+Passing options such as setting the port to listen on is a little different here because the option has to be a `manage.py` option and that works different.py. And to complicate things further you are running GNU Make and then have to pass tell that to pass over the `manage.py` option. So use pass `o=8001` to make in order to pass option `8001` to `manage.py`. In other words, to set the port here to 8001:
+
+```bash
+$ make runserver o=8001 # note, no dash
+```
 
 ### Running via docker
 
@@ -134,5 +163,3 @@ Consult the [docker-run command](https://docs.docker.com/engine/reference/run/) 
 Also see the previous section on security limitations.
 
 This dockerization was modified from [`sealemar/mathics-dockerized`](https://github.com/sealemar/mathics-dockerized). See that for more details on how this works.
-
-
