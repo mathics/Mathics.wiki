@@ -2,7 +2,7 @@ Welcome to the Mathics wiki!
 
 There is a special page on [[Contributing]] to the Mathics source code.
 
-If you're looking for instructions on how to install the latest version of Mathics, take a look at the [[Installing]] page.
+If you're looking for instructions on how to install the latest version of Mathics, take a look at the [[Installing-and-Running]] page.
 
 What is Mathics
 ---------------
