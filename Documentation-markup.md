@@ -44,11 +44,15 @@ The following commands can be used to markup documentation text.
 * `<con>$text$</con>`                                                    
   an inline console transcript.                                            
 * `<em>$text$</em>`                                                      
-  emphasized (italic) text.                                                
+  emphasized (italic) text.     
+* `<i>$text$</i>`
+  the same as `<em>`.                                           
 * `<url>$url$</url>`                                                     
   a URL.                                                                   
 * `<img src="$src$" title="$title$" label="$label$">`                     
-  an image.                                                                
+  an image.   
+* `<imgpng src="$src$" title="$title$" label="$label$">`
+  the same as `img`.                                                             
 * `<ref label="$label$">`                                                 
   a reference to an image.                                                 
 * `\skip`                                                                 
