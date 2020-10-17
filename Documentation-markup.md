@@ -8,7 +8,9 @@ The following commands can be used to specify test cases.
 * ` = $result$` the actual result of the test query.                                      
 * ` . $newline$` a newline in the test result.                                             
 * `$$identifier$$` a variable identifier in Mathics code or in text.                        
-* `#> $query$` a test query that is not shown in the documentation.                      
+* `#> $query$` a test query that is not shown in the documentation.
+* `X>` a test query that is shown in the documentation but is not ran. 
+* `S>` a test query that is shown in the documentation but is only ran if the `SANDBOX` environment variable is not set.                     
 * `-Graphics-` graphics in the test result.                                              
 * `...` a part of the test result which is not checked in the test, e.g., for randomized or system-dependent output.                                                                                                                        
                                                                                                                                                      
