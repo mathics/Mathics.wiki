@@ -6,6 +6,6 @@ Here is are the main (mostly) wiki pages you might want to look at first:
 
 * [[Installing-and-Running]]: How to install and run Mathics
 * [latest PDF doc](http://mathics.org/docs/mathics-latest.pdf). This comes form the [Mathics.org](https://mathics.org) site.
-* [[Building-the-documentation]]: Make your own PDF from sources
+* [[Documentation-and-tests]]: Information on how the documentation and testing system works and how to build the PDF documentation
 * [[Contributing]]: How you can help improve this package
 * [[Releasing]]: The dance we go through to get this to you.
