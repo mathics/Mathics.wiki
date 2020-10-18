@@ -49,3 +49,21 @@ $ python test.py -s [name]
 
 This will not re-create the corresponding documentation results, however. You 
 have to run a complete test to do that.
+
+## Requirements
+
+The following packages are required to build the PDF documentation:
+* `texlive-font-utils`
+* `latexmk`
+* `texlive-xetex`
+* `lmodern`
+* `inkscape`
+* `texlive-latex-extra`
+* `texlive-latex`
+* `texlive-fonts-recommended`
+* `asymptote`
+
+Those can be installed in Debian-based system with
+```
+$ apt-get install texlive-font-utils latexmk texlive-xetex lmodern inkscape texlive-latex-extra texlive-latex texlive-fonts-recommended asymptote
+```
