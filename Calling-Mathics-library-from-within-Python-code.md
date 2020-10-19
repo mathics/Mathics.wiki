@@ -8,7 +8,7 @@ import subprocess
 expression = "Integrate[Sin[x]/x,x]"
 cmd = ["mathics", "--no-completion", "-q", "--colors", "NOCOLOR"]
 result = subprocess.run(cmd.append(f"\"{expression}\"" )], stdout=subprocess.PIPE).stdout
-result = result.splint("\n")[-1]
+result = result.split("\n")[-1]
 result = result[result.find("=")+1:]
 ``` 
 This code runs the Mathics interpreter as a subprocess, sending a the expression as an input parameter, and extracts from the output the result. 
