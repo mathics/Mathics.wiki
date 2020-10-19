@@ -2,8 +2,7 @@ Mathics is also a Python library implementing a parser and a interpreter for WL.
 
 For single line code, one stright forward way to interpret, evaluate a WL expression, and obtaint a simple (text) formatted output  is by means of a system call
 
-```
-python=
+```python=
 import subprocess
 
 expression = "Integrate[Sin[x]/x,x]"
@@ -16,8 +15,7 @@ This code runs the Mathics interpreter as a subprocess, sending a the expression
 
 On the other hand, we can do this best calling directly to the library:
 
-```
-python=
+```python=
 from mathics.core.expression import Expression
 from mathics.core.definitions import Definitions
 from mathics.core.evaluation import Evaluation
