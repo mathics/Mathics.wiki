@@ -26,7 +26,7 @@ Update `CHANGES.rst` from `ChangeLog`
     $ git commit --amend .
     $ git push   # get CI testing going early
 
-http://rst.ninjs.org/ can be used for checking RsT
+http://rst.ninjs.org/ can be used for checking the RsT.
 
 # Build Docs
 
@@ -72,6 +72,14 @@ Todo: turn this into a script in `admin-tools`
 	$ pip uninstall mathics
 	$ popd
 
+# Upload the release to PyPI
+
+Upload it to PyPI with twine
+```bash
+$ twine upload dist/Mathics-${__version__}*
+```
+
+
 # Post-Release
 
 * Update mathicsscript
@@ -82,14 +90,3 @@ Todo: turn this into a script in `admin-tools`
   * https://groups.google.com/forum/#!forum/mathics-users, and
   * https://groups.google.com/g/sage-develsage-users
 * Update `__version__` to `NEXT_VERSION.dev0`
-
-Upload the release to PyPI
---------------------------
-Make a source distribution:
-```bash
-python setup.py sdist
-```
-Upload it to PyPI with twine
-```bash
-twine upload dist/Mathics-VERSION.tar.gz
-```
