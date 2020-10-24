@@ -1,3 +1,5 @@
+## Contributing
+
 Here is the basic workflow for contributions to the Mathics source code:
 
 1. Create your own github account and fork the [Mathics github repository](https://github.com/mathics/Mathics) (see [github help on forking](https://help.github.com/articles/fork-a-repo) which also includes explanations of further steps).
@@ -19,3 +21,28 @@ This was only a short outline of the usual git workflow. For a more complete ref
 Before, while, and after working on something, write to [mathics-devel](https://groups.google.com/forum/?fromgroups#!forum/mathics-devel) to give other developers the chance to comment on your work and to help you.
 
 Thanks for your contributions, and happy coding!
+
+
+## Developing
+
+To start developing, check out the source directory. Run
+
+```
+$ python setup.py develop
+```
+
+This will temporarily overwrite the installed package in your Python library 
+with a link to the current source directory. In addition, you might want to 
+start the Django development server with
+
+```
+$ python manage.py runserver
+```
+
+or
+
+```
+$ make runserver
+```
+
+It will restart automatically when you make changes to the source code.

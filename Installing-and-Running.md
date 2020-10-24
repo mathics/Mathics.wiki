@@ -125,7 +125,7 @@ Here, run:
 $ make runserver
 ```
 
-This is the same things as running `python mathics/manage.py runserver`.
+This is the same thing as running `python mathics/manage.py runserver`.
 
 Passing options such as setting the port to listen on is a little different here because the option has to be a `manage.py` option and that works different.py. And to complicate things further you are running GNU Make and then have to pass tell that to pass over the `manage.py` option. So use pass `o=8001` to make in order to pass option `8001` to `manage.py`. In other words, to set the port here to 8001:
 
