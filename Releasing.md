@@ -32,7 +32,7 @@ http://rst.ninjs.org/ can be used for checking the RsT.
 
     $ make docs
 
-See also [[Building the documentation]]
+See also [[Documentation and tests]].
 
 
 # Check package from github
