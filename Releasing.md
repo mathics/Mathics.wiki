@@ -1,6 +1,4 @@
-# Release
-
-## Get latest sources:
+# Get latest sources:
 
     $ git pull
 
@@ -11,7 +9,7 @@ On mathics/Mathics master branch. For each release candidate:
 update `__version__` in `mathics/version.py`
 
 
-    $ source mathics/version.py` # to set in POSIX shell
+    $ source mathics/version.py # to set in POSIX shell
     $ echo $__version__
     $ git commit -m"Get ready for release $__version__" .
 
