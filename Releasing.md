@@ -88,7 +88,18 @@ $ twine upload dist/Mathics3-${__version__}*
 
 * Update mathicsscript
 * Update docker setup
-* Upload the docs
+* Update PDF on `https://mathics.git
+
+```
+   $ cp mathics/doc/tex/mathics.pdf ../mathics.github.io/docs/mathics-${__version__}.1.0.pdf
+   $ cd ../mathics.github.io/docs
+   $ git add mathics-${__version__}.1.0.pdf
+   $ rm mathics-latest.pdf
+   $ ln -vs ln -vs mathics-${__version__}.pdf mathics-latest.pdf
+   $ git commit .
+   $ git push
+```
+
 * Announce release on Google-Groups pages
   * https://groups.google.com/forum/#!forum/mathics-devel,
   * https://groups.google.com/forum/#!forum/mathics-users, and
