@@ -1,3 +1,8 @@
+# Announce
+
+Let folks know in advance about the release. During the release of course, ensure no one is changing
+master (except the person doing the release).
+
 # Get latest sources:
 
     $ git pull
@@ -28,7 +33,7 @@ http://rst.ninjs.org/ can be used for checking the RsT.
 
 # Build Docs
 
-    $ make docs
+    $ make doc
 
 See also [[Documentation and tests]].
 
@@ -43,13 +48,13 @@ Todo: turn this into a script in `admin-tools`
 	$ mathics --version # see that new version appears
 	$ mathics -e "1+2"
 	$ mathicsserver
-	$ pip uninstall mathics
+	$ pip uninstall mathics3
 	$ popd
 
 # Make packages and check
 
     $ (cd ./admin-tools && bash ./make-dist.sh)
-	$ twine check dist/Mathics-$__version__*
+	$ twine check dist/Mathics3-$__version__*
 
 # Release on Github
 
@@ -65,16 +70,17 @@ Todo: turn this into a script in `admin-tools`
     $ pushd /tmp/gittest
 	$ pyenv local 3.7.7 # Use a version that is not the most recent
 	$ pip install -e git://github.com/mathics/Mathics.git@${__version__}#egg=mathics
+	$ mathics --version
 	$ mathics -e "1+2"
 	$ mathicsserver
-	$ pip uninstall mathics
+	$ pip uninstall mathics3
 	$ popd
 
 # Upload the release to PyPI
 
 Upload it to PyPI with twine
 ```bash
-$ twine upload dist/Mathics-${__version__}*
+$ twine upload dist/Mathics3-${__version__}*
 ```
 
 
