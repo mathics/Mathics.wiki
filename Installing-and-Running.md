@@ -15,6 +15,14 @@ Several additional dependencies over what is described above if you want to:
 
 Until we have a 1.1.x release on PyPI, you have to either install from `git` or run from a docker container.
 
+### Install from PyPI
+
+```
+   $ pip install Mathics3
+```
+
+Note the name is "Mathics3" for the most recent release. "Mathics" has pre-Python 3 code. 
+
 ### Install from git
 
 Below we give command-line instructions. There is also GitHub's git client for your operating system ([Mac](http://mac.github.com/); [Windows](http://windows.github.com/)). For that, clone mathics/Mathics (there is a button at the top of https://github.com/mathics/Mathics that says "Clone in Mac" or "Clone in Windows" depending on your platform).
