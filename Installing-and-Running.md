@@ -1,7 +1,6 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [-](#-)
 - [Installing](#installing)
     - [Install from PyPI](#install-from-pypi)
     - [Install from git](#install-from-git)
