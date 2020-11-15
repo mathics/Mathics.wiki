@@ -86,9 +86,22 @@ $ twine upload dist/Mathics3-${__version__}*
 
 # Post-Release
 
-* Update mathicsscript
-* Update docker setup
-* Update PDF on `https://mathics.git
+## Update mathicsscript
+
+## Update docker setup
+
+```
+  $ make docker-image
+  $ docker run --rm -it --name mathics-cli -v /tmp:/usr/src/app/data mathicsorg/mathics --mode cli -- --version
+  $ docker run --rm -it --name mathics-cli -v /tmp:/usr/src/app/data mathicsorg/mathics --mode cli -- -e 1+2
+  $ docker docker tag mathicsorg/mathics:latest  mathicsorg/mathics:${__version__}
+```
+
+Check https://hub.docker.com/repository/docker/mathicsorg/mathics
+
+
+## Update magic.github.io PDF
+
 
 ```
    $ cp mathics/doc/tex/mathics.pdf ../mathics.github.io/docs/mathics-${__version__}.1.0.pdf
