@@ -1,3 +1,19 @@
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [-](#-)
+- [Installing](#installing)
+    - [Install from PyPI](#install-from-pypi)
+    - [Install from git](#install-from-git)
+    - [OS-dependent packages](#os-dependent-packages)
+    - [From docker](#from-docker)
+    - [Running Mathics](#running-mathics)
+        - [Running natively](#running-natively)
+            - [Command-line interface](#command-line-interface)
+            - [Django-based-line interface](#django-based-line-interface)
+        - [Running via docker](#running-via-docker)
+
+<!-- markdown-toc end -->
 ## Requirements
 
 
@@ -21,7 +37,7 @@ Until we have a 1.1.x release on PyPI, you have to either install from `git` or 
    $ pip install Mathics3
 ```
 
-Note the name is "Mathics3" for the most recent release. "Mathics" has pre-Python 3 code. 
+Note the name is "Mathics3" for the most recent release. "Mathics" has pre-Python 3 code.
 
 ### Install from git
 
