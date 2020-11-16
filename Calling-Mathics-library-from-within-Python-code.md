@@ -13,21 +13,13 @@ result = result[result.find("=")+1:]
 ``` 
 This code runs the Mathics interpreter as a subprocess, sending a the expression as an input parameter, and extracts from the output the result. 
 
-On the other hand, we can do this best calling directly to the library:
+On the other hand, we can do this best by calling directly to the library:
 
 ```py
-from mathics.core.expression import Expression
-from mathics.core.definitions import Definitions
-from mathics.core.evaluation import Evaluation
-from mathics.core.parser import parse, SingleLineFeeder
-
-# Build definitions and evaluation objects
-definitions = Definitions(add_builtin=True)
-self.evaluation = Evaluation(definitions, catch_interrupt=False)
-
-expression = "Integrate[Sin[x]/x,x]"
-expr = parse(definitions, SingleLineFeeder(expression))
-result = expr.evaluate(evaluation)
+from mathics.session import MathicsSession
+session = MathicsSession(add_builtin=True, catch_interrupt)
+result = session.evaluate(expression)
+session.evaluation.format_output(result)
 
 ```
 
