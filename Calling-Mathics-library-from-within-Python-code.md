@@ -18,6 +18,9 @@ On the other hand, we can do this best by calling directly to the library:
 ```py
 from mathics.session import MathicsSession
 session = MathicsSession(add_builtin=True, catch_interrupt)
+
+
+expression = 'Integrate[Sin[x]/x,x]'
 result = session.evaluate(expression)
 session.evaluation.format_output(result)
 
