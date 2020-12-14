@@ -6,7 +6,8 @@
     - [Install from PyPI](#install-from-pypi)
     - [Install from Conda-Forge](#install-from-conda-forge)
     - [From docker (dockerhub)](#from-docker-dockerhub)
-    - [Install from git](#install-from-git)
+    - [From an OS-specific Repository](#from-an-os-specific-repository)
+    - [Install from git from github](#install-from-git-from-github)
     - [OS-dependent packages](#os-dependent-packages)
     - [Running Mathics](#running-mathics)
         - [Running natively](#running-natively)
@@ -22,21 +23,15 @@ Mathics runs on Python 3.6 or later. We also support PyPy 3.6 or later. Undernea
 
 ## Installing
 
-Several additional dependencies over what is described above if you want to:
-
-* build the documentation (which needs `xetex`, etc.)
-* do full testing (which needs pytest, etc.)
-* run the command-line interface
-* run the Django 3.1 webserver (which needs SQLite, etc.)
-`
-
-Until we have a 1.1.x release on PyPI, you have to either install from `git` or run from a docker container.
+Although getting the base Mathics packages is pretty simple, to get the full installation with mathics script and the various add-on packages. The docker method right now is the most complete.
 
 ### Install from PyPI
 
 ```
    $ pip install Mathics3
 ```
+
+Note the name is "Mathics3" for the most recent release. "Mathics" has pre-Python 3 code.
 
 ### Install from Conda-Forge
 
@@ -57,11 +52,17 @@ However you this step is also done implicitly if you just issue the command to r
 
 Click on the link below from [Repology.org](https://repology.org) for details for a specific OS and distribution:
 
-[![Packaging status](https://repology.org/badge/vertical-allrepos/mathics.svg)](https://repo
-
-Note the name is "Mathics3" for the most recent release. "Mathics" has pre-Python 3 code.
+[![Packaging status](https://repology.org/badge/vertical-allrepos/mathics.svg)](https://repology.org/project/mathics/versions)
 
 ### Install from git from github
+
+Several additional dependencies over what is described above if you want to:
+
+* build the documentation (which needs `xetex`, etc.)
+* do full testing (which needs pytest, etc.)
+* run the command-line interface
+* run the Django 3.1 webserver (which needs SQLite, etc.)
+`
 
 Below we give command-line instructions. There is also GitHub's git client for your operating system ([Mac](http://mac.github.com/); [Windows](http://windows.github.com/)). For that, clone mathics/Mathics (there is a button at the top of https://github.com/mathics/Mathics that says "Clone in Mac" or "Clone in Windows" depending on your platform).
 
