@@ -1,15 +1,18 @@
 <!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
 **Table of Contents**
 
-- [Install from PyPI](#install-from-pypi)
-- [Install from git](#install-from-git)
-- [OS-dependent packages](#os-dependent-packages)
-- [From docker](#from-docker)
-- [Running Mathics](#running-mathics)
-	- [Running natively](#running-natively)
-		- [Command-line interface](#command-line-interface)
-		- [Django-based-line interface](#django-based-line-interface)
-	- [Running via docker](#running-via-docker)
+- [-](#-)
+- [Installing](#installing)
+    - [Install from PyPI](#install-from-pypi)
+    - [Install from Conda-Forge](#install-from-conda-forge)
+    - [From docker (dockerhub)](#from-docker-dockerhub)
+    - [Install from git](#install-from-git)
+    - [OS-dependent packages](#os-dependent-packages)
+    - [Running Mathics](#running-mathics)
+        - [Running natively](#running-natively)
+            - [Command-line interface](#command-line-interface)
+            - [Django-based-line interface](#django-based-line-interface)
+        - [Running via docker](#running-via-docker)
 
 <!-- markdown-toc end -->
 ## Requirements
@@ -35,9 +38,30 @@ Until we have a 1.1.x release on PyPI, you have to either install from `git` or 
    $ pip install Mathics3
 ```
 
+### Install from Conda-Forge
+
+See [https://github.com/conda-forge/mathics3-feedstock](https://github.com/conda-forge/mathics3-feedstock)
+
+
+### From docker (dockerhub)
+
+As an alternative to building from source or installing a Python package, you can run pre-built code via [docker](https://www.docker.com). To download a copy of the docker image run:
+
+```
+$ docker pull mathicsorg/mathics
+```
+
+However you this step is also done implicitly if you just issue the command to run the code. That invocation is given in the next section.
+
+### From an OS-specific Repository
+
+Click on the link below from [Repology.org](https://repology.org) for details for a specific OS and distribution:
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/mathics.svg)](https://repo
+
 Note the name is "Mathics3" for the most recent release. "Mathics" has pre-Python 3 code.
 
-### Install from git
+### Install from git from github
 
 Below we give command-line instructions. There is also GitHub's git client for your operating system ([Mac](http://mac.github.com/); [Windows](http://windows.github.com/)). For that, clone mathics/Mathics (there is a button at the top of https://github.com/mathics/Mathics that says "Clone in Mac" or "Clone in Windows" depending on your platform).
 
@@ -68,17 +92,6 @@ On Mac OS X
 ```
 $ brew install sqlite3
 ```
-
-### From docker
-
-As an alternative to building from source or installing a Python package, you can run pre-built code via [docker](https://www.docker.com). To download a copy of the docker image run:
-
-```
-$ docker pull mathicsorg/mathics
-```
-
-However you this step is also done implicitly if you just issue the command to run the code. That invocation is given in the next section.
-
 
 ## Running Mathics
 
