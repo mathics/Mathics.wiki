@@ -99,7 +99,7 @@ $ twine upload dist/Mathics3-${__version__}*
   $ make docker-image
   $ docker run --rm -it --name mathics-cli -v /tmp:/usr/src/app/data mathicsorg/mathics --mode cli -- --version
   $ docker run --rm -it --name mathics-cli -v /tmp:/usr/src/app/data mathicsorg/mathics --mode cli -- -e 1+2
-  $ docker docker tag mathicsorg/mathics:latest  mathicsorg/mathics:${__version__}
+  $ docker tag mathicsorg/mathics:latest  mathicsorg/mathics:${__version__}
 ```
 
 Check https://hub.docker.com/repository/docker/mathicsorg/mathics
