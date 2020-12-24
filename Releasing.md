@@ -1,3 +1,8 @@
+_**Note**: as the code has gotten large, testing, documentation, docker building and so on can take a bit of time._
+
+_Set aside several hours, for building, CI testing, and subsidiary package building._
+
+
 # Announce
 
 Let folks know in advance about the release. During the release of course, ensure no one is changing
