@@ -113,7 +113,7 @@ Check https://hub.docker.com/repository/docker/mathicsorg/mathics
    $ cd ../mathics.github.io/docs
    $ git add mathics-${__version__}.pdf
    $ rm mathics-latest.pdf
-   $ ln -vs ln -vs mathics-${__version__}.pdf mathics-latest.pdf
+   $ ln -vs mathics-${__version__}.pdf mathics-latest.pdf
    $ git commit .
    $ git push
 ```
