@@ -109,9 +109,9 @@ Check https://hub.docker.com/repository/docker/mathicsorg/mathics
 
 
 ```
-   $ cp mathics/doc/tex/mathics.pdf ../mathics.github.io/docs/mathics-${__version__}.1.0.pdf
+   $ cp mathics/doc/tex/mathics.pdf ../mathics.github.io/docs/mathics-${__version__}.pdf
    $ cd ../mathics.github.io/docs
-   $ git add mathics-${__version__}.1.0.pdf
+   $ git add mathics-${__version__}.pdf
    $ rm mathics-latest.pdf
    $ ln -vs ln -vs mathics-${__version__}.pdf mathics-latest.pdf
    $ git commit .
