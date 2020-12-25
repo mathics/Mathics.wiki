@@ -94,6 +94,13 @@ On Mac OS X
 $ brew install sqlite3
 ```
 
+On FreeBSD:
+
+```
+$ sudo pkg install math/py-mathics
+```
+
+
 ## Running Mathics
 
 ### Running natively
