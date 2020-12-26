@@ -1,4 +1,4 @@
-Welcome to the Mathics wiki!
+_Note: documentation is currently under reorganization and move to [readthedocs](https://mathics-development-guide.readthedocs.io/en/latest/). See you over there!_
 
 Mathics is a general-purpose computer algebra system (CAS). It is meant to be a free, open-source alternative to Mathematica.
 
